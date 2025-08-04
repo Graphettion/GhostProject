@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Carousel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <section class="carousel" aria-label="Client Stories Carousel">
+    <div class="slides-wrapper">
+      <div class="slides-container" id="carouselSlides">
+        <!-- Slide 1 -->
+        <div class="carousel-slide">
+          <div class="text-block">
+            <div class="nav-buttons">
+              <button class="nav prev" aria-label="Previous slide">🡠</button>
+              <button class="nav next" aria-label="Next slide">🡢</button>
+            </div>
+            <h1>The Roberts Family’s Story</h1>
+            <p>The circumstances that might lead to homelessness can include loss of income or transportation, a falling out with loved ones, or an abrupt economic downturn. For Brandon and Jennifer, it was all of these things.</p>
+            <a href="#" class="cta-button">More Client Stories 🡢</a>
+          </div>
+          <div class="image-block">
+            <div class="image-wrapper">
+              <img src="https://placehold.co/600x400" alt="The Chen Family" />
+              <button class="play-button" aria-label="Play video">▶</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-slide">
+          <div class="text-block">
+            <div class="nav-buttons">
+              <button class="nav prev" aria-label="Previous slide">🡠</button>
+              <button class="nav next" aria-label="Next slide">🡢</button>
+            </div>
+            <h1>The Martinez Family’s Story</h1>
+            <p>After a series of medical emergencies and unexpected job loss, the Martinez family found themselves without stable housing. Thanks to community support, they now have a fresh start.</p>
+            <a href="#" class="cta-button">More Client Stories 🡢</a>
+          </div>
+          <div class="image-block">
+            <div class="image-wrapper">
+              <img src="https://placehold.co/600x400" alt="The Chen Family" />
+              <button class="play-button" aria-label="Play video">▶</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-slide">
+          <div class="text-block">
+            <div class="nav-buttons">
+              <button class="nav prev" aria-label="Previous slide">🡠</button>
+              <button class="nav next" aria-label="Next slide">🡢</button>
+            </div>
+            <h1>The Chen Family’s Story</h1>
+            <p>The Chens faced sudden displacement after their apartment building was condemned. With the help of local outreach, they transitioned into permanent housing with their children.</p>
+            <a href="#" class="cta-button">More Client Stories 🡢</a>
+          </div>
+          <div class="image-block">
+            <div class="image-wrapper">
+              <img src="https://placehold.co/600x400" alt="The Chen Family" />
+              <button class="play-button" aria-label="Play video">▶</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="dots">
+      <button class="dot active" aria-label="Slide 1"></button>
+      <button class="dot" aria-label="Slide 2"></button>
+      <button class="dot" aria-label="Slide 3"></button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
